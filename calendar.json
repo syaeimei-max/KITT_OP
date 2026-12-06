@@ -1,850 +1,826 @@
 [
     {
-        "title": "OPEC-JMMC Meetings",
-        "country": "All",
-        "date": "2026-11-29T05:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "OPEC Meetings",
-        "country": "All",
-        "date": "2026-11-29T06:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "西 Parliamentary Election",
-        "country": "EUR",
-        "date": "2026-11-29T06:15:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "初值 Industrial Production 月率",
-        "country": "JPY",
-        "date": "2026-11-29T18:50:00-05:00",
+        "title": "ANZ Job Advertisements 月率",
+        "country": "AUD",
+        "date": "2026-12-06T19:35:00-05:00",
         "impact": "Low",
-        "forecast": "2.0%",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "ANZ Job Advertisements 月率",
+        "country": "AUD",
+        "date": "2026-12-06T19:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
         "previous": "2.2%"
     },
     {
-        "title": "零售銷售 年率",
+        "title": "Leading Indicators",
         "country": "JPY",
-        "date": "2026-11-29T18:50:00-05:00",
+        "date": "2026-12-07T00:00:00-05:00",
         "impact": "Low",
-        "forecast": "2.7%",
-        "previous": "2.3%"
+        "forecast": "117.0%",
+        "previous": "116.4%"
     },
     {
-        "title": "MI Inflation Gauge 月率",
-        "country": "AUD",
-        "date": "2026-11-29T19:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.5%"
-    },
-    {
-        "title": "ANZ Business Confidence",
-        "country": "NZD",
-        "date": "2026-11-29T19:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "52.5"
-    },
-    {
-        "title": "Company Operating Profits 季率",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.4%",
-        "previous": "1.8%"
-    },
-    {
-        "title": "Household Spending 月率",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "0.6%"
-    },
-    {
-        "title": "Private Sector Credit 月率",
-        "country": "AUD",
-        "date": "2026-11-29T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.5%",
-        "previous": "0.6%"
-    },
-    {
-        "title": "日本央行行長 Ueda 發言",
-        "country": "JPY",
-        "date": "2026-11-29T20:05:00-05:00",
-        "impact": "High",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "製造業 PMI",
-        "country": "CNY",
-        "date": "2026-11-29T20:30:00-05:00",
-        "impact": "Low",
-        "forecast": "49.4",
-        "previous": "49.3"
-    },
-    {
-        "title": "Non-製造業 PMI",
-        "country": "CNY",
-        "date": "2026-11-29T20:30:00-05:00",
-        "impact": "Low",
-        "forecast": "49.6",
-        "previous": "49.7"
-    },
-    {
-        "title": "Housing Starts 年率",
-        "country": "JPY",
-        "date": "2026-11-30T00:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-6.8%",
-        "previous": "-2.7%"
-    },
-    {
-        "title": "德 Import Prices 月率",
+        "title": "德 Factory Orders 月率",
         "country": "EUR",
-        "date": "2026-11-30T02:00:00-05:00",
+        "date": "2026-12-07T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "1.3%",
-        "previous": "2.1%"
+        "forecast": "0.9%",
+        "previous": "4.4%"
     },
     {
-        "title": "德 零售銷售 月率",
-        "country": "EUR",
-        "date": "2026-11-30T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "1.5%",
-        "previous": "-2.0%"
-    },
-    {
-        "title": "德 初值 CPI 月率",
-        "country": "EUR",
-        "date": "2026-11-30T02:29:00-05:00",
-        "impact": "Medium",
-        "forecast": "-0.3%",
-        "previous": "-0.2%"
-    },
-    {
-        "title": "GDP 季率",
-        "country": "CHF",
-        "date": "2026-11-30T03:00:00-05:00",
+        "title": "Lloyds HPI 月率",
+        "country": "GBP",
+        "date": "2026-12-07T02:00:00-05:00",
         "impact": "Low",
         "forecast": "0.2%",
-        "previous": "1.9%"
+        "previous": "-0.6%"
     },
     {
-        "title": "KOF Economic Barometer",
+        "title": "Foreign Currency Reserves",
         "country": "CHF",
-        "date": "2026-11-30T03:00:00-05:00",
+        "date": "2026-12-07T03:00:00-05:00",
         "impact": "Low",
-        "forecast": "107.9",
-        "previous": "107.6"
-    },
-    {
-        "title": "M4 貨幣供給 月率",
-        "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "0.2%",
-        "previous": "0.1%"
-    },
-    {
-        "title": "抵押貸款批准",
-        "country": "GBP",
-        "date": "2026-11-30T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "53K",
-        "previous": "53K"
-    },
-    {
-        "title": "個人淨貸款 月率",
-        "country": "GBP",
-        "date": "2026-11-30T04:32:00-05:00",
-        "impact": "Low",
-        "forecast": "5.6B",
-        "previous": "5.8B"
-    },
-    {
-        "title": "義 初值 CPI 月率",
-        "country": "EUR",
-        "date": "2026-11-30T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.2%",
-        "previous": "0.9%"
-    },
-    {
-        "title": "GDP 月率",
-        "country": "CAD",
-        "date": "2026-11-30T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "-0.1%",
-        "previous": "0.0%"
-    },
-    {
-        "title": "歐央總裁拉加德 發言",
-        "country": "EUR",
-        "date": "2026-11-30T09:30:00-05:00",
-        "impact": "Medium",
         "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "芝加哥 PMI",
-        "country": "USD",
-        "date": "2026-11-30T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.2",
-        "previous": "55.3"
-    },
-    {
-        "title": "歐央總裁拉加德 發言",
-        "country": "EUR",
-        "date": "2026-11-30T11:30:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
+        "previous": "759B"
     },
     {
         "title": "失業率",
+        "country": "CHF",
+        "date": "2026-12-07T03:00:00-05:00",
+        "impact": "Low",
+        "forecast": "3.1%",
+        "previous": "3.1%"
+    },
+    {
+        "title": "英國央行行長 Bailey 發言",
+        "country": "GBP",
+        "date": "2026-12-07T04:15:00-05:00",
+        "impact": "Medium",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Sentix Investor Confidence",
+        "country": "EUR",
+        "date": "2026-12-07T04:30:00-05:00",
+        "impact": "Low",
+        "forecast": "1.9",
+        "previous": "2.4"
+    },
+    {
+        "title": "終值 就業變動 季率",
+        "country": "EUR",
+        "date": "2026-12-07T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.0%",
+        "previous": "0.0%"
+    },
+    {
+        "title": "Revised GDP 季率",
+        "country": "EUR",
+        "date": "2026-12-07T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.4%",
+        "previous": "0.4%"
+    },
+    {
+        "title": "央行委員 Breeden 發言",
+        "country": "GBP",
+        "date": "2026-12-07T05:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "央行委員 Ramsden 發言",
+        "country": "GBP",
+        "date": "2026-12-07T06:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "歐洲央行總裁-Designate Hernandez de Cos 發言",
+        "country": "EUR",
+        "date": "2026-12-07T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Consumer Credit 月率",
+        "country": "USD",
+        "date": "2026-12-07T15:00:00-05:00",
+        "impact": "Low",
+        "forecast": "14.2B",
+        "previous": "27.8B"
+    },
+    {
+        "title": "製造業 Sales 季率",
+        "country": "NZD",
+        "date": "2026-12-07T16:45:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.1%"
+    },
+    {
+        "title": "Average Cash Earnings 年率",
         "country": "JPY",
-        "date": "2026-11-30T18:30:00-05:00",
+        "date": "2026-12-07T18:30:00-05:00",
+        "impact": "Low",
+        "forecast": "3.8%",
+        "previous": "4.6%"
+    },
+    {
+        "title": "Household Spending 年率",
+        "country": "JPY",
+        "date": "2026-12-07T18:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-2.3%",
+        "previous": "-6.8%"
+    },
+    {
+        "title": "Bank Lending 年率",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "5.2%",
+        "previous": "5.2%"
+    },
+    {
+        "title": "經常帳",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "2.31T",
+        "previous": "1.82T"
+    },
+    {
+        "title": "終值 GDP Price 指數 年率",
+        "country": "JPY",
+        "date": "2026-12-07T18:50:00-05:00",
         "impact": "Low",
         "forecast": "2.4%",
         "previous": "2.4%"
     },
     {
-        "title": "Capital Spending q/y",
+        "title": "終值 GDP 季率",
         "country": "JPY",
-        "date": "2026-11-30T18:50:00-05:00",
+        "date": "2026-12-07T18:50:00-05:00",
         "impact": "Low",
-        "forecast": "4.2%",
-        "previous": "1.6%"
-    },
-    {
-        "title": "BRC Shop Price 指數 年率",
-        "country": "GBP",
-        "date": "2026-11-30T19:01:00-05:00",
-        "impact": "Low",
-        "forecast": "2.3%",
-        "previous": "2.1%"
-    },
-    {
-        "title": "Building Approvals 月率",
-        "country": "AUD",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-3.8%",
-        "previous": "5.1%"
-    },
-    {
-        "title": "經常帳",
-        "country": "AUD",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-25.5B",
-        "previous": "-27.2B"
-    },
-    {
-        "title": "製造業 PMI 終值",
-        "country": "JPY",
-        "date": "2026-11-30T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "53.7",
-        "previous": "53.7"
-    },
-    {
-        "title": "RatingDog 製造業 PMI",
-        "country": "CNY",
-        "date": "2026-11-30T20:45:00-05:00",
-        "impact": "Low",
-        "forecast": "51.4",
-        "previous": "52.0"
-    },
-    {
-        "title": "Commodity Prices 年率",
-        "country": "AUD",
-        "date": "2026-12-01T00:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "12.5%"
-    },
-    {
-        "title": "Nationwide HPI 月率",
-        "country": "GBP",
-        "date": "2026-12-01T02:00:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.2%",
+        "forecast": "0.0%",
         "previous": "0.0%"
     },
     {
-        "title": "零售銷售 年率",
-        "country": "CHF",
-        "date": "2026-12-01T02:30:00-05:00",
+        "title": "BRC 零售銷售 Monitor 年率",
+        "country": "GBP",
+        "date": "2026-12-07T19:01:00-05:00",
         "impact": "Low",
-        "forecast": "1.8%",
-        "previous": "1.6%"
+        "forecast": "1.3%",
+        "previous": "1.1%"
     },
     {
-        "title": "澳洲央行行長 Bullock 發言",
+        "title": "NAB Business Confidence",
         "country": "AUD",
-        "date": "2026-12-01T03:15:00-05:00",
+        "date": "2026-12-07T19:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-15"
+    },
+    {
+        "title": "貿易帳",
+        "country": "CNY",
+        "date": "2026-12-07T22:03:00-05:00",
+        "impact": "Low",
+        "forecast": "745B",
+        "previous": "713B"
+    },
+    {
+        "title": "USD-Denominated 貿易帳",
+        "country": "CNY",
+        "date": "2026-12-07T22:04:00-05:00",
+        "impact": "Low",
+        "forecast": "118.5B",
+        "previous": "105.3B"
+    },
+    {
+        "title": "基準利率",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
+        "impact": "High",
+        "forecast": "4.85%",
+        "previous": "4.85%"
+    },
+    {
+        "title": "澳洲央行聲明",
+        "country": "AUD",
+        "date": "2026-12-07T22:30:00-05:00",
         "impact": "High",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "西 製造業 PMI",
+        "title": "30年期公債拍賣",
+        "country": "JPY",
+        "date": "2026-12-07T22:35:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.85|3.4"
+    },
+    {
+        "title": "RBA 記者會",
+        "country": "AUD",
+        "date": "2026-12-07T23:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Economy Watchers Sentiment",
+        "country": "JPY",
+        "date": "2026-12-08T00:00:00-05:00",
+        "impact": "Low",
+        "forecast": "45.8",
+        "previous": "46.1"
+    },
+    {
+        "title": "德 Industrial Production 月率",
         "country": "EUR",
-        "date": "2026-12-01T03:15:00-05:00",
+        "date": "2026-12-08T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "52.5",
-        "previous": "52.2"
+        "forecast": "-0.1%",
+        "previous": "0.7%"
     },
     {
-        "title": "製造業 PMI",
-        "country": "CHF",
-        "date": "2026-12-01T03:30:00-05:00",
-        "impact": "Low",
-        "forecast": "56.2",
-        "previous": "56.7"
-    },
-    {
-        "title": "義 製造業 PMI",
+        "title": "義 銀行休假",
         "country": "EUR",
-        "date": "2026-12-01T03:45:00-05:00",
-        "impact": "Low",
-        "forecast": "50.0",
-        "previous": "49.4"
+        "date": "2026-12-08T02:03:00-05:00",
+        "impact": "Holiday",
+        "forecast": "",
+        "previous": ""
     },
     {
-        "title": "法 製造業 PMI 終值",
+        "title": "法 貿易帳",
         "country": "EUR",
-        "date": "2026-12-01T03:50:00-05:00",
+        "date": "2026-12-08T02:45:00-05:00",
         "impact": "Low",
-        "forecast": "47.9",
-        "previous": "47.9"
+        "forecast": "-6.9B",
+        "previous": "-7.3B"
     },
     {
-        "title": "德 製造業 PMI 終值",
-        "country": "EUR",
-        "date": "2026-12-01T03:55:00-05:00",
-        "impact": "Low",
-        "forecast": "55.0",
-        "previous": "55.0"
-    },
-    {
-        "title": "央行委員 Pill 發言",
+        "title": "10年期公債拍賣",
         "country": "GBP",
-        "date": "2026-12-01T03:55:00-05:00",
+        "date": "2026-12-08T05:33:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "5.27|3.4"
+    },
+    {
+        "title": "NFIB Small Business 指數",
+        "country": "USD",
+        "date": "2026-12-08T06:00:00-05:00",
+        "impact": "Low",
+        "forecast": "98.3",
+        "previous": "97.8"
+    },
+    {
+        "title": "ADP Weekly 就業變動",
+        "country": "USD",
+        "date": "2026-12-08T08:15:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "製造業 PMI 終值",
-        "country": "EUR",
-        "date": "2026-12-01T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "52.9",
-        "previous": "52.9"
-    },
-    {
-        "title": "製造業 PMI 終值",
-        "country": "GBP",
-        "date": "2026-12-01T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "52.7",
-        "previous": "52.7"
-    },
-    {
-        "title": "核心CPI 初值 預估 年率",
-        "country": "EUR",
-        "date": "2026-12-01T05:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "2.6%",
-        "previous": "2.5%"
-    },
-    {
-        "title": "CPI 初值 預估 年率",
-        "country": "EUR",
-        "date": "2026-12-01T05:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "3.8%",
-        "previous": "4.0%"
-    },
-    {
-        "title": "央行委員 Breeden 發言",
-        "country": "GBP",
-        "date": "2026-12-01T07:50:00-05:00",
+        "title": "ADP Weekly 就業變動",
+        "country": "USD",
+        "date": "2026-12-08T08:16:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": ""
+        "previous": "21.0K"
     },
     {
-        "title": "GDT Price 指數",
-        "country": "NZD",
-        "date": "2026-12-01T09:13:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
-    },
-    {
-        "title": "製造業 PMI",
+        "title": "貿易帳",
         "country": "CAD",
-        "date": "2026-12-01T09:30:00-05:00",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "4.9B",
+        "previous": "5.4B"
+    },
+    {
+        "title": "Revised Nonfarm Productivity 季率",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "4.3%",
+        "previous": "3.6%"
+    },
+    {
+        "title": "Revised Unit Labor Costs 季率",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-1.4%",
+        "previous": "-0.7%"
+    },
+    {
+        "title": "貿易帳",
+        "country": "USD",
+        "date": "2026-12-08T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "-119.4B",
+        "previous": "-105.0B"
+    },
+    {
+        "title": "10年期公債拍賣",
+        "country": "USD",
+        "date": "2026-12-08T13:01:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "49.6"
-    },
-    {
-        "title": "製造業 PMI 終值",
-        "country": "USD",
-        "date": "2026-12-01T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.5",
-        "previous": "54.5"
-    },
-    {
-        "title": "ISM 製造業 PMI",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "55.0",
-        "previous": "55.5"
-    },
-    {
-        "title": "JOLTS 職位空缺",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "7.44M",
-        "previous": "7.52M"
-    },
-    {
-        "title": "Construction Spending 月率",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.7%",
-        "previous": "-1.9%"
-    },
-    {
-        "title": "FOMC 委員 Bowman 發言",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "ISM 製造業 Prices",
-        "country": "USD",
-        "date": "2026-12-01T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "71.4",
-        "previous": "75.2"
-    },
-    {
-        "title": "RCM/TIPP Economic Optimism",
-        "country": "USD",
-        "date": "2026-12-01T10:02:00-05:00",
-        "impact": "Low",
-        "forecast": "49.3",
-        "previous": "48.5"
-    },
-    {
-        "title": "Omdia Total Vehicle Sales",
-        "country": "USD",
-        "date": "2026-12-01T10:15:00-05:00",
-        "impact": "Low",
-        "forecast": "15.8M",
-        "previous": "15.5M"
+        "previous": "5.02|2.5"
     },
     {
         "title": "API Weekly Statistical Bulletin",
         "country": "USD",
-        "date": "2026-12-01T16:30:00-05:00",
+        "date": "2026-12-08T16:30:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "Building Consents 月率",
+        "title": "M2 Money Stock 年率",
+        "country": "JPY",
+        "date": "2026-12-08T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "1.7%",
+        "previous": "1.7%"
+    },
+    {
+        "title": "官員 基準利率",
         "country": "NZD",
-        "date": "2026-12-01T16:45:00-05:00",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "3.00%",
+        "previous": "2.75%"
+    },
+    {
+        "title": "RBNZ 貨幣政策聲明",
+        "country": "NZD",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "RBNZ Rate Statement",
+        "country": "NZD",
+        "date": "2026-12-08T20:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "CPI 年率",
+        "country": "CNY",
+        "date": "2026-12-08T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "0.6%",
+        "previous": "0.7%"
+    },
+    {
+        "title": "PPI 年率",
+        "country": "CNY",
+        "date": "2026-12-08T20:30:00-05:00",
+        "impact": "Low",
+        "forecast": "5.2%",
+        "previous": "5.7%"
+    },
+    {
+        "title": "RBNZ 記者會",
+        "country": "NZD",
+        "date": "2026-12-08T21:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "初值 Machine Tool Orders 年率",
+        "country": "JPY",
+        "date": "2026-12-09T01:00:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "-7.9%"
+        "previous": "42.5%"
     },
     {
-        "title": "Overseas Trade 指數 季率",
-        "country": "NZD",
-        "date": "2026-12-01T16:45:00-05:00",
-        "impact": "Low",
-        "forecast": "3.1%",
-        "previous": "-9.0%"
-    },
-    {
-        "title": "Monetary Base 年率",
-        "country": "JPY",
-        "date": "2026-12-01T18:50:00-05:00",
-        "impact": "Low",
-        "forecast": "-11.2%",
-        "previous": "-13.6%"
-    },
-    {
-        "title": "GDP 季率",
-        "country": "AUD",
-        "date": "2026-12-01T19:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.5%",
-        "previous": "0.4%"
-    },
-    {
-        "title": "Consumer Confidence",
-        "country": "JPY",
-        "date": "2026-12-02T00:00:00-05:00",
-        "impact": "Low",
-        "forecast": "34.6",
-        "previous": "35.0"
-    },
-    {
-        "title": "CPI 月率",
-        "country": "CHF",
-        "date": "2026-12-02T02:30:00-05:00",
-        "impact": "High",
-        "forecast": "-0.2%",
-        "previous": "0.2%"
-    },
-    {
-        "title": "法 央行總裁 Budget Balance",
+        "title": "德 貿易帳",
         "country": "EUR",
-        "date": "2026-12-02T02:45:00-05:00",
+        "date": "2026-12-09T02:00:00-05:00",
         "impact": "Low",
-        "forecast": "",
-        "previous": "-159.2B"
-    },
-    {
-        "title": "西 失業 變動",
-        "country": "EUR",
-        "date": "2026-12-02T03:00:00-05:00",
-        "impact": "Low",
-        "forecast": "14.2K",
-        "previous": "43.1K"
+        "forecast": "16.7B",
+        "previous": "15.6B"
     },
     {
         "title": "歐央總裁拉加德 發言",
         "country": "EUR",
-        "date": "2026-12-02T03:40:00-05:00",
+        "date": "2026-12-09T04:10:00-05:00",
         "impact": "Medium",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "義 Monthly 失業率",
-        "country": "EUR",
-        "date": "2026-12-02T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "6.3%",
-        "previous": "6.3%"
-    },
-    {
-        "title": "失業率",
-        "country": "EUR",
-        "date": "2026-12-02T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "6.5%",
-        "previous": "6.5%"
-    },
-    {
-        "title": "央行委員 Mann 發言",
-        "country": "GBP",
-        "date": "2026-12-02T05:05:00-05:00",
-        "impact": "Low",
+        "title": "BOC Rate Statement",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "ADP 非農就業人數",
+        "title": "Overnight Rate",
+        "country": "CAD",
+        "date": "2026-12-09T09:45:00-05:00",
+        "impact": "High",
+        "forecast": "2.75%",
+        "previous": "2.50%"
+    },
+    {
+        "title": "成屋銷售",
         "country": "USD",
-        "date": "2026-12-02T08:15:00-05:00",
+        "date": "2026-12-09T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "80K",
-        "previous": "86K"
+        "forecast": "3.67B",
+        "previous": "3.75M"
+    },
+    {
+        "title": "終值 Wholesale Inventories 月率",
+        "country": "USD",
+        "date": "2026-12-09T10:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.9%",
+        "previous": "0.9%"
+    },
+    {
+        "title": "BOC 記者會",
+        "country": "CAD",
+        "date": "2026-12-09T10:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
     },
     {
         "title": "原油庫存",
         "country": "USD",
-        "date": "2026-12-02T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.0M",
-        "previous": "1.1M"
-    },
-    {
-        "title": "ANZ Commodity Prices 月率",
-        "country": "NZD",
-        "date": "2026-12-02T19:00:00-05:00",
+        "date": "2026-12-09T10:30:00-05:00",
         "impact": "Low",
         "forecast": "",
-        "previous": "0.6%"
-    },
-    {
-        "title": "Goods 貿易帳",
-        "country": "AUD",
-        "date": "2026-12-02T19:30:00-05:00",
-        "impact": "Low",
-        "forecast": "1.55B",
-        "previous": "2.83B"
-    },
-    {
-        "title": "RatingDog 服務業 PMI",
-        "country": "CNY",
-        "date": "2026-12-02T20:45:00-05:00",
-        "impact": "Low",
-        "forecast": "50.7",
-        "previous": "50.8"
-    },
-    {
-        "title": "10年期公債拍賣",
-        "country": "JPY",
-        "date": "2026-12-02T22:35:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "2.77|3.2"
-    },
-    {
-        "title": "西 服務業 PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:15:00-05:00",
-        "impact": "Low",
-        "forecast": "56.1",
-        "previous": "57.2"
-    },
-    {
-        "title": "義 服務業 PMI",
-        "country": "EUR",
-        "date": "2026-12-03T03:45:00-05:00",
-        "impact": "Low",
-        "forecast": "51.8",
-        "previous": "52.0"
-    },
-    {
-        "title": "法 服務業 PMI 終值",
-        "country": "EUR",
-        "date": "2026-12-03T03:50:00-05:00",
-        "impact": "Low",
-        "forecast": "46.6",
-        "previous": "46.6"
-    },
-    {
-        "title": "德 服務業 PMI 終值",
-        "country": "EUR",
-        "date": "2026-12-03T03:55:00-05:00",
-        "impact": "Low",
-        "forecast": "54.0",
-        "previous": "54.0"
-    },
-    {
-        "title": "歐央總裁拉加德 發言",
-        "country": "EUR",
-        "date": "2026-12-03T04:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "",
-        "previous": ""
-    },
-    {
-        "title": "服務業 PMI 終值",
-        "country": "EUR",
-        "date": "2026-12-03T04:00:00-05:00",
-        "impact": "Low",
-        "forecast": "51.2",
-        "previous": "51.2"
-    },
-    {
-        "title": "服務業 PMI 終值",
-        "country": "GBP",
-        "date": "2026-12-03T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "52.0",
-        "previous": "52.0"
-    },
-    {
-        "title": "PPI 月率",
-        "country": "EUR",
-        "date": "2026-12-03T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "1.5%",
-        "previous": "2.5%"
-    },
-    {
-        "title": "Challenger Job Cuts 年率",
-        "country": "USD",
-        "date": "2026-12-03T05:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-71.3%"
-    },
-    {
-        "title": "Labor Productivity 季率",
-        "country": "CAD",
-        "date": "2026-12-03T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-0.3%",
-        "previous": "1.0%"
-    },
-    {
-        "title": "初請失業金",
-        "country": "USD",
-        "date": "2026-12-03T08:30:00-05:00",
-        "impact": "Low",
-        "forecast": "192K",
-        "previous": "189K"
-    },
-    {
-        "title": "服務業 PMI 終值",
-        "country": "USD",
-        "date": "2026-12-03T09:45:00-05:00",
-        "impact": "Low",
-        "forecast": "54.7",
-        "previous": "54.7"
-    },
-    {
-        "title": "ISM 服務業 PMI",
-        "country": "USD",
-        "date": "2026-12-03T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "54.6",
-        "previous": "54.5"
-    },
-    {
-        "title": "Factory Orders 月率",
-        "country": "USD",
-        "date": "2026-12-03T10:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.4%",
-        "previous": "1.8%"
-    },
-    {
-        "title": "Natural Gas Storage",
-        "country": "USD",
-        "date": "2026-12-03T10:30:00-05:00",
-        "impact": "Low",
-        "forecast": "-22B",
-        "previous": "-24B"
-    },
-    {
-        "title": "法 Industrial Production 月率",
-        "country": "EUR",
-        "date": "2026-12-04T02:45:00-05:00",
-        "impact": "Low",
-        "forecast": "0.2%",
-        "previous": "-0.5%"
-    },
-    {
-        "title": "Construction PMI",
-        "country": "GBP",
-        "date": "2026-12-04T04:30:00-05:00",
-        "impact": "Low",
-        "forecast": "44.2",
-        "previous": "43.6"
-    },
-    {
-        "title": "義 零售銷售 月率",
-        "country": "EUR",
-        "date": "2026-12-04T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.1%",
-        "previous": "0.1%"
-    },
-    {
-        "title": "零售銷售 月率",
-        "country": "EUR",
-        "date": "2026-12-04T05:00:00-05:00",
-        "impact": "Low",
-        "forecast": "0.3%",
-        "previous": "-0.7%"
-    },
-    {
-        "title": "就業變動",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "19.2K",
-        "previous": "-4.7K"
-    },
-    {
-        "title": "失業率",
-        "country": "CAD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "6.7%",
-        "previous": "6.7%"
-    },
-    {
-        "title": "平均時薪 月率",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "0.3%",
-        "previous": "0.4%"
-    },
-    {
-        "title": "非農就業人數",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "92K",
-        "previous": "165K"
-    },
-    {
-        "title": "失業率",
-        "country": "USD",
-        "date": "2026-12-04T08:30:00-05:00",
-        "impact": "High",
-        "forecast": "4.1%",
-        "previous": "4.1%"
+        "previous": "3.3M"
     },
     {
         "title": "德 德央行長 Nagel 發言",
         "country": "EUR",
-        "date": "2026-12-04T09:30:00-05:00",
+        "date": "2026-12-09T13:00:00-05:00",
         "impact": "Low",
         "forecast": "",
         "previous": ""
     },
     {
-        "title": "Ivey PMI",
-        "country": "CAD",
-        "date": "2026-12-04T10:00:00-05:00",
+        "title": "聯邦基金利率",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "4.25%",
+        "previous": "4.00%"
+    },
+    {
+        "title": "FOMC Economic Projections",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "FOMC 聲明",
+        "country": "USD",
+        "date": "2026-12-09T14:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "FOMC 記者會",
+        "country": "USD",
+        "date": "2026-12-09T14:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "Visitor Arrivals 月率",
+        "country": "NZD",
+        "date": "2026-12-09T16:45:00-05:00",
         "impact": "Low",
-        "forecast": "57.5",
-        "previous": "58.3"
+        "forecast": "",
+        "previous": "2.6%"
     },
     {
-        "title": "初值 密大消費者信心",
-        "country": "USD",
-        "date": "2026-12-04T10:00:00-05:00",
-        "impact": "Medium",
-        "forecast": "53.4",
-        "previous": "51.0"
+        "title": "BSI 製造業指數",
+        "country": "JPY",
+        "date": "2026-12-09T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "8.2",
+        "previous": "7.6"
     },
     {
-        "title": "初值 UoM Inflation Expectations",
+        "title": "PPI 年率",
+        "country": "JPY",
+        "date": "2026-12-09T18:50:00-05:00",
+        "impact": "Low",
+        "forecast": "7.2%",
+        "previous": "7.1%"
+    },
+    {
+        "title": "RICS House Price Balance",
+        "country": "GBP",
+        "date": "2026-12-09T19:01:00-05:00",
+        "impact": "Low",
+        "forecast": "-38%",
+        "previous": "-36%"
+    },
+    {
+        "title": "德 終值 CPI 月率",
+        "country": "EUR",
+        "date": "2026-12-10T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.5%",
+        "previous": "-0.5%"
+    },
+    {
+        "title": "SNB Monetary Policy Assessment",
+        "country": "CHF",
+        "date": "2026-12-10T03:30:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "SNB 政策利率",
+        "country": "CHF",
+        "date": "2026-12-10T03:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.00%",
+        "previous": "0.00%"
+    },
+    {
+        "title": "SNB 記者會",
+        "country": "CHF",
+        "date": "2026-12-10T04:00:00-05:00",
+        "impact": "High",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "M2 Money Supply 年率",
+        "country": "CNY",
+        "date": "2026-12-10T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "7.1%",
+        "previous": "7.1%"
+    },
+    {
+        "title": "New Loans",
+        "country": "CNY",
+        "date": "2026-12-10T04:03:00-05:00",
+        "impact": "Low",
+        "forecast": "220B",
+        "previous": "-100B"
+    },
+    {
+        "title": "Eurogroup Meetings",
+        "country": "EUR",
+        "date": "2026-12-10T05:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "核心CPI 月率",
         "country": "USD",
-        "date": "2026-12-04T10:00:00-05:00",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "0.2%",
+        "previous": "0.3%"
+    },
+    {
+        "title": "核心CPI 年率",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "2.9%",
+        "previous": "2.6%"
+    },
+    {
+        "title": "CPI 月率",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "-0.1%",
+        "previous": "0.4%"
+    },
+    {
+        "title": "CPI 年率",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "High",
+        "forecast": "3.7%",
+        "previous": "3.7%"
+    },
+    {
+        "title": "初請失業金",
+        "country": "USD",
+        "date": "2026-12-10T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "193K",
+        "previous": "181K"
+    },
+    {
+        "title": "Natural Gas Storage",
+        "country": "USD",
+        "date": "2026-12-10T10:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-24B"
+    },
+    {
+        "title": "30年期公債拍賣",
+        "country": "USD",
+        "date": "2026-12-10T13:01:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "5.44|2.4"
+    },
+    {
+        "title": "Federal Budget Balance",
+        "country": "USD",
+        "date": "2026-12-10T14:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-404.1B"
+    },
+    {
+        "title": "BusinessNZ 製造業 指數",
+        "country": "NZD",
+        "date": "2026-12-10T16:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "54.9"
+    },
+    {
+        "title": "GDP 月率",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "High",
+        "forecast": "0.1%",
+        "previous": "0.2%"
+    },
+    {
+        "title": "Construction Output 月率",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.4%",
+        "previous": "0.8%"
+    },
+    {
+        "title": "Goods 貿易帳",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-21.0B",
+        "previous": "-22.3B"
+    },
+    {
+        "title": "指數 of 服務業 3m/3m",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.6%",
+        "previous": "0.9%"
+    },
+    {
+        "title": "Industrial Production 月率",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.0%",
+        "previous": "0.3%"
+    },
+    {
+        "title": "製造業 Production 月率",
+        "country": "GBP",
+        "date": "2026-12-11T02:00:00-05:00",
+        "impact": "Low",
+        "forecast": "0.1%",
+        "previous": "0.7%"
+    },
+    {
+        "title": "法 終值 CPI 月率",
+        "country": "EUR",
+        "date": "2026-12-11T02:45:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.7%",
+        "previous": "-0.7%"
+    },
+    {
+        "title": "義 Industrial Production 月率",
+        "country": "EUR",
+        "date": "2026-12-11T04:00:00-05:00",
+        "impact": "Low",
+        "forecast": "-0.3%",
+        "previous": "1.2%"
+    },
+    {
+        "title": "Consumer Inflation Expectations",
+        "country": "GBP",
+        "date": "2026-12-11T04:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "3.2%"
+    },
+    {
+        "title": "義 Quarterly 失業率",
+        "country": "EUR",
+        "date": "2026-12-11T05:00:00-05:00",
+        "impact": "Low",
+        "forecast": "5.6%",
+        "previous": "5.6%"
+    },
+    {
+        "title": "ECOFIN Meetings",
+        "country": "EUR",
+        "date": "2026-12-11T05:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "義 10年期公債拍賣",
+        "country": "EUR",
+        "date": "2026-12-11T05:33:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "營建許可 月率",
+        "country": "CAD",
+        "date": "2026-12-11T08:30:00-05:00",
+        "impact": "Low",
+        "forecast": "1.3%",
+        "previous": "-4.1%"
+    },
+    {
+        "title": "FOMC 委員 Barkin 發言",
+        "country": "USD",
+        "date": "2026-12-11T09:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "FOMC 委員 Goolsbee 發言",
+        "country": "USD",
+        "date": "2026-12-11T09:40:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
+        "title": "CB Leading 指數 月率",
+        "country": "AUD",
+        "date": "2026-12-11T10:30:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
+    },
+    {
+        "title": "FOMC 委員 Waller 發言",
+        "country": "USD",
+        "date": "2026-12-11T14:00:00-05:00",
         "impact": "Medium",
         "forecast": "",
-        "previous": "4.3%"
+        "previous": ""
+    },
+    {
+        "title": "FOMC 委員 Cook 發言",
+        "country": "USD",
+        "date": "2026-12-11T14:15:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
     }
 ]
