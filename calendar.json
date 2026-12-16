@@ -408,14 +408,6 @@
         "previous": "46.2"
     },
     {
-        "title": "MI Leading 指數 月率",
-        "country": "AUD",
-        "date": "2026-12-15T18:30:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "0.0%"
-    },
-    {
         "title": "核心 Machinery Orders 月率",
         "country": "JPY",
         "date": "2026-12-15T18:50:00-05:00",
@@ -430,6 +422,14 @@
         "impact": "Low",
         "forecast": "-0.78T",
         "previous": "-0.77T"
+    },
+    {
+        "title": "MI Leading 指數 月率",
+        "country": "AUD",
+        "date": "2026-12-15T19:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "0.0%"
     },
     {
         "title": "製造業 PMI 初值",
@@ -636,7 +636,7 @@
         "country": "USD",
         "date": "2026-12-16T09:45:00-05:00",
         "impact": "Low",
-        "forecast": "54.4",
+        "forecast": "54.5",
         "previous": "54.7"
     },
     {
@@ -652,7 +652,7 @@
         "country": "USD",
         "date": "2026-12-16T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "26",
+        "forecast": "25",
         "previous": "25"
     },
     {
@@ -684,7 +684,7 @@
         "country": "AUD",
         "date": "2026-12-16T19:30:00-05:00",
         "impact": "High",
-        "forecast": "23.0K",
+        "forecast": "21.5K",
         "previous": "-43.5K"
     },
     {
@@ -708,7 +708,7 @@
         "country": "EUR",
         "date": "2026-12-17T04:00:00-05:00",
         "impact": "Low",
-        "forecast": "90.7",
+        "forecast": "90.9",
         "previous": "90.6"
     },
     {
@@ -760,6 +760,14 @@
         "previous": "4.00%"
     },
     {
+        "title": "BOE Inflation Letter",
+        "country": "GBP",
+        "date": "2026-12-17T07:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": ""
+    },
+    {
         "title": "再融資利率",
         "country": "EUR",
         "date": "2026-12-17T08:15:00-05:00",
@@ -796,7 +804,7 @@
         "country": "CAD",
         "date": "2026-12-17T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-0.1%",
         "previous": "-0.2%"
     },
     {
@@ -860,7 +868,7 @@
         "country": "USD",
         "date": "2026-12-17T10:00:00-05:00",
         "impact": "Low",
-        "forecast": "-0.1%",
+        "forecast": "0.2%",
         "previous": "-4.7%"
     },
     {
@@ -868,7 +876,7 @@
         "country": "USD",
         "date": "2026-12-17T10:30:00-05:00",
         "impact": "Low",
-        "forecast": "",
+        "forecast": "-43B",
         "previous": "-23B"
     },
     {
@@ -1012,7 +1020,7 @@
         "country": "USD",
         "date": "2026-12-18T08:30:00-05:00",
         "impact": "Low",
-        "forecast": "-327B",
+        "forecast": "-328B",
         "previous": "-246B"
     },
     {
