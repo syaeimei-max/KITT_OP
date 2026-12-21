@@ -32,14 +32,6 @@
         "previous": "5.0%"
     },
     {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-21T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-    },
-    {
         "title": "德 Buba Monthly Report",
         "country": "EUR",
         "date": "2026-12-21T06:00:00-05:00",
@@ -72,6 +64,14 @@
         "previous": ""
     },
     {
+        "title": "BOJ 核心CPI 年率",
+        "country": "JPY",
+        "date": "2026-12-22T00:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "2.3%"
+    },
+    {
         "title": "經常帳",
         "country": "GBP",
         "date": "2026-12-22T02:00:00-05:00",
@@ -102,6 +102,14 @@
         "impact": "Low",
         "forecast": "0.4%",
         "previous": "0.4%"
+    },
+    {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-22T02:02:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
     },
     {
         "title": "ADP Weekly 就業變動",
