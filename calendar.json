@@ -360,14 +360,6 @@
         "previous": ""
     },
     {
-        "title": "Foreign Direct Investment ytd/y",
-        "country": "CNY",
-        "date": "2026-12-25T02:02:00-05:00",
-        "impact": "Low",
-        "forecast": "",
-        "previous": "-2.4%"
-    },
-    {
         "title": "德 銀行休假",
         "country": "EUR",
         "date": "2026-12-25T02:02:00-05:00",
@@ -390,6 +382,14 @@
         "impact": "Holiday",
         "forecast": "",
         "previous": ""
+    },
+    {
+        "title": "Foreign Direct Investment ytd/y",
+        "country": "CNY",
+        "date": "2026-12-25T04:00:00-05:00",
+        "impact": "Low",
+        "forecast": "",
+        "previous": "-2.4%"
     },
     {
         "title": "銀行休假",
